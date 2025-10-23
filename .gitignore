@@ -1,0 +1,37 @@
+# ROS2 / colcon
+build/
+install/
+log/
+*.pyc
+__pycache__/
+.local/
+.vscode/
+*.swp
+*.swo
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+
+# Gazebo / Gazebo Sim caches
+.home/
+gz_* 
+*.db
+
+# Node / python envs
+venv/
+env/
+.env
+*.egg-info
+
+# Large media and binary models (consider git-lfs for these)
+*.stl
+*.dae
+*.obj
+*.ply
+*.pcd
+
+# Misc
+*.log
